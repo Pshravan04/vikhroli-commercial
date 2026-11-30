@@ -6,3 +6,17 @@
     --button-text-color: #fff;
     --button-text-hover-color: #fff;
 }
+
+.unit-plan-figure {
+    width: 100%;
+    max-width: 340px;
+    height: 220px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.unit_plan_img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
